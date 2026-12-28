@@ -8,13 +8,10 @@ Please use this repo to [file issues](https://github.com/WildernessLabs/Meadow_I
 |---|---|
 | [902](https://github.com/WildernessLabs/Meadow_Issues/issues/902) | [CLI 3.0.4: meadow app run loses the app output printed while runtime enable is waiting](https://github.com/WildernessLabs/Meadow_Issues/issues/902) |
 | [901](https://github.com/WildernessLabs/Meadow_Issues/issues/901) | [3.0.0.0: runtime restarts silently during HttpClient requests over Wi-Fi](https://github.com/WildernessLabs/Meadow_Issues/issues/901) |
-| [899](https://github.com/WildernessLabs/Meadow_Issues/issues/899) | [TftSpi 3.0.2-beta: partial refresh on Project Lab is slower than a full refresh](https://github.com/WildernessLabs/Meadow_Issues/issues/899) |
 | [898](https://github.com/WildernessLabs/Meadow_Issues/issues/898) | [3.0.0.0: ConnectToDefaultAccessPoint during OS auto-connect freezes the whole app](https://github.com/WildernessLabs/Meadow_Issues/issues/898) |
 | [897](https://github.com/WildernessLabs/Meadow_Issues/issues/897) | [3.0.0.0 / ESP32 2.5.0.0: EspResetPanic on first boot after wifi.config.yaml is written; app does not start](https://github.com/WildernessLabs/Meadow_Issues/issues/897) |
 | [894](https://github.com/WildernessLabs/Meadow_Issues/issues/894) | [3.0.0.0: trim fails with IL2009 on the .NET 11 BCL (SR.GetUsingResourceKeysSwitchValue missing)](https://github.com/WildernessLabs/Meadow_Issues/issues/894) |
 | [889](https://github.com/WildernessLabs/Meadow_Issues/issues/889) | [Shopify store down?](https://github.com/WildernessLabs/Meadow_Issues/issues/889) |
-| [885](https://github.com/WildernessLabs/Meadow_Issues/issues/885) | [MicroJson Time Parsing](https://github.com/WildernessLabs/Meadow_Issues/issues/885) |
-| [884](https://github.com/WildernessLabs/Meadow_Issues/issues/884) | [MicroJson.Deserialize null lists](https://github.com/WildernessLabs/Meadow_Issues/issues/884) |
 | [879](https://github.com/WildernessLabs/Meadow_Issues/issues/879) | [Maple shows OS error when WiFi is disconnected](https://github.com/WildernessLabs/Meadow_Issues/issues/879) |
 ## Needs Re-Test
 
@@ -34,9 +31,9 @@ Please use this repo to [file issues](https://github.com/WildernessLabs/Meadow_I
 
 | Query |  |
 |:------|-:|
-| P0 | [1](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap0) |
-| P1 | [26](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap1) |
-| P2 | [19](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap2) |
+| P0 | [0](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap0) |
+| P1 | [24](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap1) |
+| P2 | [18](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap2) |
 ## Meadow.OS
 
 | Query |  |
@@ -76,6 +73,6 @@ Please use this repo to [file issues](https://github.com/WildernessLabs/Meadow_I
 
 | Query |  |
 |:------|-:|
-| P0 | [1](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap0%20label%3Adocs) |
+| P0 | [0](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap0%20label%3Adocs) |
 | P1 | [0](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap1%20label%3Adocs) |
 | P2 | [0](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap2%20label%3Adocs) |
