@@ -12,15 +12,14 @@ Please use this repo to [file issues](https://github.com/WildernessLabs/Meadow_I
 | [898](https://github.com/WildernessLabs/Meadow_Issues/issues/898) | [3.0.0.0: ConnectToDefaultAccessPoint during OS auto-connect freezes the whole app](https://github.com/WildernessLabs/Meadow_Issues/issues/898) |
 | [897](https://github.com/WildernessLabs/Meadow_Issues/issues/897) | [3.0.0.0 / ESP32 2.5.0.0: EspResetPanic on first boot after wifi.config.yaml is written; app does not start](https://github.com/WildernessLabs/Meadow_Issues/issues/897) |
 | [894](https://github.com/WildernessLabs/Meadow_Issues/issues/894) | [3.0.0.0: trim fails with IL2009 on the .NET 11 BCL (SR.GetUsingResourceKeysSwitchValue missing)](https://github.com/WildernessLabs/Meadow_Issues/issues/894) |
-| [890](https://github.com/WildernessLabs/Meadow_Issues/issues/890) | [File system full not reported correctly during file write](https://github.com/WildernessLabs/Meadow_Issues/issues/890) |
 | [889](https://github.com/WildernessLabs/Meadow_Issues/issues/889) | [Shopify store down?](https://github.com/WildernessLabs/Meadow_Issues/issues/889) |
 | [885](https://github.com/WildernessLabs/Meadow_Issues/issues/885) | [MicroJson Time Parsing](https://github.com/WildernessLabs/Meadow_Issues/issues/885) |
 | [884](https://github.com/WildernessLabs/Meadow_Issues/issues/884) | [MicroJson.Deserialize null lists](https://github.com/WildernessLabs/Meadow_Issues/issues/884) |
+| [879](https://github.com/WildernessLabs/Meadow_Issues/issues/879) | [Maple shows OS error when WiFi is disconnected](https://github.com/WildernessLabs/Meadow_Issues/issues/879) |
 ## Needs Re-Test
 
 | Issue | Title |
 |---|---|
-| [878](https://github.com/WildernessLabs/Meadow_Issues/issues/878) | [Doing a write to SD-Card caused `Meadow.OS` to lockup](https://github.com/WildernessLabs/Meadow_Issues/issues/878) |
 | [787](https://github.com/WildernessLabs/Meadow_Issues/issues/787) | [[VS Code Ext 2.0.0] Deployment sometimes says `Visual Studio has Connected` and then halts](https://github.com/WildernessLabs/Meadow_Issues/issues/787) |
 | [786](https://github.com/WildernessLabs/Meadow_Issues/issues/786) | [[VS Code Ext 2.0.0] Extension attempts to start debugging when deployment fails](https://github.com/WildernessLabs/Meadow_Issues/issues/786) |
 | [619](https://github.com/WildernessLabs/Meadow_Issues/issues/619) | [Setting breakpoint In TensorFlow sample causing runtime exception](https://github.com/WildernessLabs/Meadow_Issues/issues/619) |
@@ -30,12 +29,13 @@ Please use this repo to [file issues](https://github.com/WildernessLabs/Meadow_I
 | [607](https://github.com/WildernessLabs/Meadow_Issues/issues/607) | [ Issue with ClientWebSocket connection](https://github.com/WildernessLabs/Meadow_Issues/issues/607) |
 | [323](https://github.com/WildernessLabs/Meadow_Issues/issues/323) | [Scan for access points sometimes returns corrupt information](https://github.com/WildernessLabs/Meadow_Issues/issues/323) |
 | [558](https://github.com/WildernessLabs/Meadow_Issues/issues/558) | [Device.PlatformOS.Sleep allows DateTime and TimeSpan entries that are too limited and DateTime values that have already past](https://github.com/WildernessLabs/Meadow_Issues/issues/558) |
+| [256](https://github.com/WildernessLabs/Meadow_Issues/issues/256) | [Device.Information.DeviceName does not change in time to catch an automated AP connect](https://github.com/WildernessLabs/Meadow_Issues/issues/256) |
 ## Open Bugs
 
 | Query |  |
 |:------|-:|
 | P0 | [1](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap0) |
-| P1 | [29](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap1) |
+| P1 | [27](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap1) |
 | P2 | [19](https://github.com/WildernessLabs/Meadow_Issues/issues?q=is%3Aopen%20is%3Aissue%20label%3Abug%20label%3Ap2) |
 ## Meadow.OS
 
